@@ -6,8 +6,8 @@
 <br>
 
 <!-- Badges -->
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=flat&color=1f6feb" alt="Followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=aarrrgerrr-afk&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+<a href="https://github.com/aarrrgerrr-afk?tab=followers"><img src="https://img.shields.io/github/followers/aarrrgerrr-afk?label=Followers&style=flat&color=1f6feb" alt="Followers" /></a>
 
 </div>
 
